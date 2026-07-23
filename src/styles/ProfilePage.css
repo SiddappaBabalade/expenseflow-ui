@@ -1,0 +1,1105 @@
+/* .profile-wrapper {
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 680px;
+}
+
+.profile-wrapper h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1B3A6B;
+  margin: 0 0 24px;
+}
+
+/* ── Profile card ── */
+/* .profile-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.profile-banner {
+  background: linear-gradient(135deg, #1B3A6B, #2E5FA3);
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  border: 3px solid rgba(255,255,255,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+}
+
+.profile-banner-info h2 {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.profile-banner-info p {
+  color: rgba(255,255,255,0.8);
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.profile-details {
+  padding: 24px 32px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+  gap: 16px;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  min-width: 140px;
+}
+
+.detail-value {
+  font-size: 14px;
+  color: #1e293b;
+  font-weight: 500;
+} */
+
+/* ── Edit form ── */
+/*.edit-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  padding: 28px 32px;
+}
+
+.edit-card h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1B3A6B;
+  margin: 0 0 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  background: #f8fafc;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus,
+.form-select:focus {
+  border-color: #2E5FA3;
+  background: white;
+}
+
+.form-success {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #15803d;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.form-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #dc2626;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.btn-save {
+  padding: 11px 28px;
+  background: linear-gradient(90deg, #1B3A6B, #2E5FA3);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-save:hover    { opacity: 0.9; }
+.btn-save:disabled { background: #93c5fd; cursor: not-allowed; } */
+
+
+
+/*.profile-wrapper {
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 680px;
+}
+
+.profile-wrapper h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1B3A6B;
+  margin: 0 0 24px;
+}
+
+/* ───────────────────────────────────────────
+   Profile Card
+─────────────────────────────────────────── */
+/*.profile-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.profile-banner {
+  background: linear-gradient(135deg, #1B3A6B, #2E5FA3);
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ───────────────────────────────────────────
+   Avatar Section
+─────────────────────────────────────────── */
+
+/*.profile-avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.25);
+  border: 3px solid rgba(255,255,255,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+}
+
+.profile-avatar-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255,255,255,0.5);
+  display: block;
+}
+
+/* Camera Button */
+
+/*.avatar-upload-label {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 28px;
+  height: 28px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: pointer;
+  border: 2px solid #1B3A6B;
+  transition: 0.2s;
+  box-shadow: 0 2px 6px rgba(0,0,0,.2);
+}
+
+.avatar-upload-label:hover {
+  transform: scale(1.1);
+  background: #eff6ff;
+}
+
+.avatar-upload-input {
+  display: none;
+}
+
+/* Upload Loading */
+
+/*.avatar-uploading {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: rgba(0,0,0,.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: .5;
+  }
+
+  100% {
+    opacity: 1;
+  }
+
+}
+
+/* ───────────────────────────────────────────
+   Banner Info
+─────────────────────────────────────────── */
+
+/*.profile-banner-info h2 {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.profile-banner-info p {
+  color: rgba(255,255,255,.85);
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 20px;
+  background: rgba(255,255,255,.2);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ───────────────────────────────────────────
+   Profile Details
+─────────────────────────────────────────── */
+
+/*.profile-details {
+  padding: 24px 32px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  width: 140px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.detail-value {
+  font-size: 14px;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+/* ───────────────────────────────────────────
+   Edit Profile
+─────────────────────────────────────────── */
+
+/*.edit-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  padding: 30px;
+}
+
+.edit-card h2 {
+  color: #1B3A6B;
+  font-size: 18px;
+  margin-bottom: 22px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #dbe4ee;
+  background: #f8fafc;
+  outline: none;
+  font-size: 14px;
+  transition: .2s;
+  box-sizing: border-box;
+}
+
+.form-input:focus,
+.form-select:focus {
+  background: white;
+  border-color: #2E5FA3;
+}
+
+/* Success */
+
+/*.form-success {
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  color: #15803d;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+/* Error */
+
+/*.form-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+/* Save Button */
+
+/*.btn-save {
+  padding: 12px 30px;
+  background: linear-gradient(90deg,#1B3A6B,#2E5FA3);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.btn-save:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(46,95,163,.25);
+}
+
+.btn-save:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  box-shadow: none;
+}*/
+
+
+
+/* ===============================
+/* ==========================================
+   PROFILE PAGE MAIN
+========================================== */
+
+.profile-wrapper {
+    width: calc(100% - 80px);
+    margin: 10px auto;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+/* TITLE */
+
+.profile-wrapper h1 {
+
+    text-align: center;
+    color: #123d7a;
+    font-size: 28px;
+    margin-bottom:10px;
+
+}
+
+
+/* ==========================================
+   PROFILE CARD
+========================================== */
+
+.profile-card {
+
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.15);
+
+    
+
+}
+
+
+
+/* ==========================================
+   PROFILE HEADER
+========================================== */
+
+.profile-banner {
+
+    height:145px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #184a9b,
+        #1b52a3
+    );
+
+    padding:25px 35px;
+
+    display:flex;
+    align-items:center;
+
+    gap:25px;
+
+    color:white;
+
+}
+
+
+
+/* ==========================================
+   PROFILE IMAGE
+========================================== */
+
+
+.profile-avatar-wrapper{
+
+    width:120px;
+    height:120px;
+    position:relative;
+
+}
+
+
+
+.profile-avatar-img{
+
+    width:80px;
+    height:80px;
+
+    border-radius:30%;
+
+    object-fit:cover;
+
+    border:
+    5px solid rgba(255,255,255,.7);
+
+}
+
+
+
+.profile-avatar{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    background:
+    rgba(255,255,255,.15);
+
+    border:
+    5px solid rgba(255,255,255,.7);
+
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+
+    font-size:50px;
+    font-weight:700;
+
+}
+/* Completely hides the browser's native text and input button box */
+.hidden-file-input {
+  display: none !important;
+}
+
+
+
+
+
+/* CAMERA BUTTON */
+
+/* .avatar-upload-label{
+
+
+    position:absolute;
+
+    bottom:5px;
+    right:5px;
+
+
+    width:30px;
+    height:30px;
+
+
+    background:white;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+
+    box-shadow:
+    0 2px 8px rgba(0,0,0,.3);
+
+
+} */
+
+
+
+/* ==========================================
+   USER INFORMATION
+========================================== */
+
+
+.profile-banner-info h2{
+
+
+    font-size:35px;
+
+    margin:0 0 8px;
+
+    font-weight:700;
+color: #ffffff;
+
+}
+
+
+
+.profile-banner-info p{
+
+
+    font-size:20px;
+
+    margin:5px 0;
+
+    opacity:.95;
+
+
+}
+
+
+
+.role-badge{
+
+
+    display:inline-block;
+
+
+    margin-top:5px;
+
+    padding:7px 16px;
+
+
+    border-radius:20px;
+
+
+    background:#e7f0ff;
+
+    color:#1451b4;
+
+
+    font-size:14px;
+
+    font-weight:600;
+
+
+}
+
+
+
+/* ==========================================
+   DETAILS SECTION
+========================================== */
+
+
+.profile-details{
+
+
+    padding:10px 25px 15px;
+
+}
+
+
+
+.detail-row{
+
+
+    display:flex;
+
+    align-items:center;
+
+
+    height:55px;
+
+
+    border-bottom:
+    1px solid #e8edf5;
+
+
+}
+
+
+
+.detail-row:last-child{
+
+    border:none;
+
+}
+
+
+
+.detail-label{
+
+
+    width:45%;
+
+
+    color:#52637d;
+
+
+    font-size:18px;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+.detail-value{
+
+
+    color:#18243a;
+
+
+    font-size:19px;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+
+
+/* ==========================================
+   EDIT PROFILE CARD
+========================================== */
+
+
+.edit-card{
+
+
+    background:white;
+
+
+    border-radius:16px;
+
+
+    padding:25px 30px;
+
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.08);
+
+
+}
+
+
+
+.edit-card h2{
+
+
+    text-align:center;
+
+
+    color:#173b73;
+
+
+    font-size:28px;
+
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+/* ==========================================
+   FORM
+========================================== */
+
+
+.form-group{
+
+
+    margin-bottom:22px;
+
+
+}
+
+
+.form-group label{
+
+
+    display:block;
+
+    margin-bottom:8px;
+
+
+    color:#40516b;
+
+
+    font-size:15px;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+
+.form-input,
+.form-select{
+
+
+    width:70%;
+
+
+    height:30px;
+
+
+    padding:0 12px;
+
+
+    border-radius:6px;
+
+
+    border:
+
+    1px solid #d8e0eb;
+
+
+    background:#fff;
+
+
+    font-size:16px;
+
+
+}
+
+
+
+.form-input:focus,
+.form-select:focus{
+
+
+    outline:none;
+
+
+    border-color:#2864b7;
+
+
+    box-shadow:
+    0 0 0 3px rgba(40,100,183,.15);
+
+
+}
+
+
+
+/* ==========================================
+   SAVE BUTTON
+========================================== */
+
+
+.btn-save{
+
+
+    width:160px;
+
+    height:40px;
+
+text-align:center;
+  
+    margin: 20px auto 0 !important;
+
+
+    display:block;
+
+
+    border:none;
+
+
+    border-radius:7px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #1553b7,
+        #2d72d5
+    );
+
+
+    color:white;
+
+
+    font-size:15px;
+
+
+    font-weight:600;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+.btn-save:hover{
+
+
+    transform:translateY(-2px);
+
+
+    box-shadow:
+    0 8px 15px rgba(30,90,180,.3);
+
+
+}
+
+
+
+/* ==========================================
+   ALERT
+========================================== */
+
+
+.form-success,
+.form-error{
+
+
+    padding:12px;
+
+    border-radius:8px;
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+/* ==========================================
+   LOADER
+========================================== */
+
+
+.page-loader{
+
+
+    height:70vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+}
+
+
+.spinner{
+
+
+    width:45px;
+
+    height:45px;
+
+
+    border:
+
+    5px solid #ddd;
+
+
+    border-top:
+
+    5px solid #2864b7;
+
+
+    border-radius:50%;
+
+
+    animation:spin 1s linear infinite;
+
+
+}
+
+
+@keyframes spin{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+
+@media(max-width:900px){
+
+
+.profile-wrapper{
+
+    max-width: 750px;
+    margin: 15px auto;
+    padding: 10px;
+    font-family: "Segoe UI", sans-serif;
+
+}
+
+
+
+.profile-banner{
+
+
+    flex-direction:column;
+
+    height:auto;
+
+    text-align:center;
+
+}
+
+
+
+.detail-row{
+
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:15px 0;
+
+    align-items:flex-start;
+
+
+}
+
+
+
+.detail-label{
+
+
+    width:100%;
+
+    margin-bottom:5px;
+
+}
+
+
+
+}

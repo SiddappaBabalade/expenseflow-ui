@@ -1,0 +1,80 @@
+.sidebar {
+  min-height: 100vh;
+  background: #1B3A6B;
+  transition: width 0.2s ease;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-nav-label {
+  padding: 24px 20px 16px;
+  border-bottom: 1px solid #2E5FA3;
+}
+
+.sidebar-nav-label p {
+  color: #93c5fd;
+  font-size: 11px;
+  font-weight: 600;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.sidebar-nav {
+  padding: 12px 0;
+  flex: 1;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #93c5fd;
+  border-left: 3px solid transparent;
+  font-size: 14px;
+  font-weight: 400;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.sidebar-link.active {
+  color: #ffffff;
+  background: #2E5FA3;
+  border-left: 3px solid #0E9CDB;
+  font-weight: 600;
+}
+
+.sidebar-link-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.sidebar-footer {
+  padding: 16px 20px;
+  border-top: 1px solid #2E5FA3;
+  background: #1B3A6B;
+}
+
+.sidebar-footer-label {
+  color: #93c5fd;
+  font-size: 11px;
+  margin: 0 0 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.sidebar-footer-value {
+  color: #ffffff;
+  font-size: 13px;
+  margin: 0;
+}
