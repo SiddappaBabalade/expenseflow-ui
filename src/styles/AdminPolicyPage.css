@@ -1,0 +1,246 @@
+/* ==========================================
+   ADMIN POLICY MANAGEMENT
+========================================== */
+
+.admin-policy-page{
+    padding:35px;
+    background:#f4f7fb;
+    min-height:100vh;
+    font-family:"Segoe UI",sans-serif;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.policy-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+    background:white;
+    padding:28px 35px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.policy-header h1{
+    margin:0;
+    color:#1B3A6B;
+    font-size:30px;
+    font-weight:700;
+}
+
+.policy-header p{
+    margin-top:8px;
+    color:#64748b;
+    font-size:15px;
+}
+
+/* ==========================================
+   SAVE BUTTON
+========================================== */
+
+.save-btn{
+    background:linear-gradient(135deg,#1B3A6B,#2E5FA3);
+    color:white;
+    border:none;
+    padding:15px 28px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.save-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(27,58,107,.35);
+}
+
+/* ==========================================
+   FORM CARD
+========================================== */
+
+.policy-form{
+
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+}
+
+/* ==========================================
+   GRID
+========================================== */
+
+.form-grid{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    margin-bottom:30px;
+
+}
+
+/* ==========================================
+   INPUTS
+========================================== */
+
+.form-group{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.form-group label{
+
+    margin-bottom:10px;
+    color:#1B3A6B;
+    font-weight:700;
+    font-size:14px;
+
+}
+
+.form-group input{
+
+    padding:14px 16px;
+    border:1px solid #dbe3ee;
+    border-radius:10px;
+    font-size:15px;
+    transition:.25s;
+    outline:none;
+    background:#fafcff;
+
+}
+
+.form-group input:focus{
+
+    border-color:#2E5FA3;
+    box-shadow:0 0 0 4px rgba(46,95,163,.15);
+    background:white;
+
+}
+
+/* ==========================================
+   TEXTAREA
+========================================== */
+
+.form-group textarea{
+
+    margin-top:10px;
+    border:1px solid #dbe3ee;
+    border-radius:12px;
+    padding:16px;
+    font-size:15px;
+    resize:vertical;
+    transition:.25s;
+    background:#fafcff;
+    line-height:1.6;
+
+}
+
+.form-group textarea:focus{
+
+    border-color:#2E5FA3;
+    box-shadow:0 0 0 4px rgba(46,95,163,.15);
+    outline:none;
+    background:white;
+
+}
+
+/* ==========================================
+   CHECKBOX
+========================================== */
+
+.checkbox-area{
+
+    margin:20px 0 35px;
+
+}
+
+.checkbox-area label{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:16px;
+    color:#1B3A6B;
+    font-weight:700;
+
+}
+
+.checkbox-area input{
+
+    width:20px;
+    height:20px;
+    accent-color:#1B3A6B;
+}
+
+/* ==========================================
+   SECTION DIVIDER
+========================================== */
+
+.form-group + .form-group{
+
+    margin-top:25px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:900px){
+
+.form-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.policy-header{
+
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+
+}
+
+.save-btn{
+
+width:100%;
+
+}
+
+.policy-form{
+
+padding:25px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.admin-policy-page{
+
+padding:20px;
+
+}
+
+.policy-header{
+
+padding:20px;
+
+}
+
+.policy-header h1{
+
+font-size:24px;
+
+}
+
+}

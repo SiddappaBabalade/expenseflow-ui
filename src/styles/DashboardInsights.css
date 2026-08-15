@@ -1,0 +1,84 @@
+.dashboard-insights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 26px;
+}
+
+.dashboard-insights .insight-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  padding: 18px 20px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dashboard-insights .insight-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+}
+
+.dashboard-insights .insight-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+.dashboard-insights .insight-card.blue .insight-icon {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.dashboard-insights .insight-card.orange .insight-icon {
+  background: #fff7ed;
+  color: #f59e0b;
+}
+
+.dashboard-insights .insight-card.green .insight-icon {
+  background: #f0fdf4;
+  color: #16a34a;
+}
+
+.dashboard-insights .insight-card.purple .insight-icon {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.dashboard-insights .insight-card h4 {
+  margin: 0 0 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dashboard-insights .insight-card h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #1e293b;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .dashboard-insights {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .dashboard-insights {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

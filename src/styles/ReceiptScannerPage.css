@@ -1,0 +1,452 @@
+/* ==========================================================
+   EXPENSEFLOW AI - COMPLETE RECEIPT SCANNER & TABLE STYLESHEET
+   ========================================================== */
+
+/* ── Global Container & Page Layout ── */
+.receipt-scanner-page {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  padding: 40px 24px !important;
+  background-color: #f8fafc !important;
+  min-height: calc(100vh - 70px) !important;
+  box-sizing: border-box !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+/* ── MAIN FORM CARD ── */
+.scanner-card {
+  width: 100% !important;
+  max-width: 850px !important;
+  background: #ffffff !important;
+  border-radius: 24px !important;
+  padding: 40px 36px !important;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.07) !important;
+  border: 1px solid #e2e8f0 !important;
+  box-sizing: border-box !important;
+}
+
+.scanner-header {
+  text-align: center !important;
+  margin-bottom: 24px !important;
+}
+
+.scanner-icon {
+  font-size: 40px !important;
+  margin-bottom: 8px !important;
+  display: block !important;
+}
+
+.scanner-header h1 {
+  margin: 0 !important;
+  font-size: 26px !important;
+  font-weight: 700 !important;
+  color: #173b71 !important;
+  letter-spacing: -0.3px !important;
+}
+
+.receipt-scanner-subtitle {
+  margin-top: 6px !important;
+  color: #64748b !important;
+  font-size: 14.5px !important;
+  line-height: 1.4 !important;
+}
+
+/* ── FORM LAYOUT ── */
+.receipt-scanner-form {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+
+.receipt-scanner-form > * {
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Remove double/nested container borders inside the form */
+.receipt-scanner-form div,
+.receipt-scanner-form section {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* ==========================================================
+   COMPACT HEIGHT & FULL-WIDTH DROPZONE
+   ========================================================== */
+
+.receipt-scanner-form label,
+.upload-dropzone,
+.dropzone-container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+
+  /* Reduced vertical height */
+  padding: 20px 24px !important;
+  min-height: auto !important;
+
+  border: 1.5px dashed #93c5fd !important;
+  border-radius: 16px !important;
+  background-color: #f0f7ff !important;
+  cursor: pointer !important;
+  transition: all 0.25s ease !important;
+  box-sizing: border-box !important;
+
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  position: relative !important;
+}
+
+.receipt-scanner-form label:hover,
+.upload-dropzone:hover {
+  background-color: #e0f2fe !important;
+  border-color: #2563eb !important;
+}
+
+/* Icon & Spacing Adjustment */
+.receipt-scanner-form label > *:first-child,
+.upload-dropzone > *:first-child,
+.receipt-scanner-form label img,
+.receipt-scanner-form label svg,
+.receipt-scanner-form label .upload-icon,
+.upload-icon-badge {
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  background: #2563eb !important;
+  color: #ffffff !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 auto 8px auto !important;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25) !important;
+  font-size: 20px !important;
+  flex-shrink: 0 !important;
+}
+
+.receipt-scanner-form label img,
+.receipt-scanner-form label svg {
+  width: 22px !important;
+  height: 22px !important;
+  margin: 0 !important;
+}
+
+.receipt-scanner-form label h3,
+.upload-dropzone h3 {
+  margin: 0 !important;
+  font-size: 16.5px !important;
+  font-weight: 700 !important;
+  color: #173b71 !important;
+}
+
+.receipt-scanner-form label p,
+.upload-dropzone p {
+  margin: 2px 0 8px !important;
+  color: #64748b !important;
+  font-size: 13px !important;
+}
+
+.receipt-scanner-form label button,
+.upload-dropzone button,
+.btn-choose-file,
+.receipt-scanner-form label span:not(.upload-file-types) {
+  display: inline-block !important;
+  padding: 8px 20px !important;
+  margin: 2px 0 !important;
+  background: #2563eb !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  border: none !important;
+}
+
+.upload-file-types,
+.receipt-scanner-form label span:last-child {
+  margin-top: 6px !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  color: #94a3b8 !important;
+  letter-spacing: 0.4px !important;
+}
+
+.receipt-scanner-form input[type="file"] {
+  display: none !important;
+}
+
+/* ==========================================================
+   BUTTONS & FILE DISPLAY
+   ========================================================== */
+
+.selected-file {
+  background: #eff6ff !important;
+  color: #2563eb !important;
+  border: 1px solid #bfdbfe !important;
+  padding: 12px 16px !important;
+  border-radius: 10px !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.receipt-scanner-form button[type="submit"],
+.receipt-scanner-form > button,
+.btn-upload-scan {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 14px 24px !important;
+  border: none !important;
+  border-radius: 12px !important;
+  background: linear-gradient(135deg, #173b71 0%, #2563eb 100%) !important;
+  color: #ffffff !important;
+  font-size: 15.5px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25) !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+
+.receipt-scanner-form button[type="submit"]:hover,
+.receipt-scanner-form > button:hover,
+.btn-upload-scan:hover {
+  background: linear-gradient(135deg, #1e4888 0%, #1d4ed8 100%) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35) !important;
+}
+
+.receipt-scanner-form button[type="submit"]:disabled,
+.receipt-scanner-form > button:disabled,
+.btn-upload-scan:disabled {
+  opacity: 0.65 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* ==========================================================
+   ALERTS & RESULT CARDS
+   ========================================================== */
+
+.receipt-scanner-error {
+  margin: 14px auto 0 auto !important;
+  width: 100% !important;
+  padding: 12px 16px !important;
+  background: #fef2f2 !important;
+  color: #dc2626 !important;
+  border-left: 4px solid #dc2626 !important;
+  border-radius: 10px !important;
+  font-size: 13.5px !important;
+  font-weight: 500 !important;
+}
+
+.receipt-scanner-success {
+  margin: 14px auto 0 auto !important;
+  width: 100% !important;
+  padding: 12px 16px !important;
+  border-radius: 10px !important;
+  background: #dcfce7 !important;
+  color: #15803d !important;
+  text-align: center !important;
+  font-weight: 600 !important;
+  font-size: 13.5px !important;
+}
+
+.receipt-result-card {
+  margin-top: 24px !important;
+  background: #ffffff !important;
+  border-radius: 18px !important;
+  padding: 24px !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05) !important;
+  border: 1px solid #e2e8f0 !important;
+  text-align: center !important;
+}
+
+.receipt-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 16px !important;
+  margin: 20px 0 !important;
+}
+
+.info-card {
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 14px !important;
+  padding: 14px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+/* ==========================================================
+   "CREATE EXPENSE" CTA BUTTON (Scanner Result Card)
+   ========================================================== */
+
+.receipt-result-card button,
+.receipt-result-card a,
+.btn-create-expense {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  width: auto !important;
+  min-width: 200px !important;
+  padding: 12px 28px !important;
+  margin: 16px auto 0 auto !important;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+  color: #ffffff !important;
+  font-size: 14.5px !important;
+  font-weight: 700 !important;
+  border-radius: 10px !important;
+  border: none !important;
+  cursor: pointer !important;
+  transition: all 0.25s ease !important;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25) !important;
+  text-decoration: none !important;
+  line-height: 1.2 !important;
+}
+
+.receipt-result-card button:hover,
+.receipt-result-card a:hover,
+.btn-create-expense:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35) !important;
+}
+
+/* ==========================================================
+   TABLE ACTION BUTTONS (MY EXPENSES PAGE) — modernized
+   ========================================================== */
+
+.expenses-table td:last-child,
+table td:last-child {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  padding-top: 12px !important;
+  padding-bottom: 12px !important;
+  white-space: nowrap !important;
+}
+
+.expenses-table td:last-child > div,
+.expenses-table td:last-child > span,
+table td:last-child > div,
+table td:last-child > span {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+/* Shared base — both buttons get identical height/line-box regardless
+   of border width, so Submit (no border) and Delete (1px border) line up. */
+.expenses-table td:last-child button,
+.expenses-table td:last-child a,
+table td:last-child button,
+table td:last-child a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  height: 36px !important;
+  padding: 0 16px !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  width: auto !important;
+  min-width: unset !important;
+  line-height: 1 !important;
+}
+
+.expenses-table td:last-child button svg,
+.expenses-table td:last-child a svg,
+table td:last-child button svg,
+table td:last-child a svg {
+  width: 14px !important;
+  height: 14px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Submit — solid primary */
+.expenses-table td:last-child button:first-child,
+.expenses-table td:last-child button:first-of-type,
+table td:last-child button:first-child,
+table td:last-child button:first-of-type {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  border: 1px solid #2563eb !important;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.22) !important;
+}
+
+.expenses-table td:last-child button:first-child:hover,
+table td:last-child button:first-child:hover {
+  background: #1d4ed8 !important;
+  border-color: #1d4ed8 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3) !important;
+}
+
+.expenses-table td:last-child button:first-child:active,
+table td:last-child button:first-child:active {
+  transform: translateY(0) !important;
+  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.25) !important;
+}
+
+/* Delete — quiet ghost/outline, turns solid red only on hover */
+.expenses-table td:last-child button:nth-child(2),
+.expenses-table td:last-child button:last-child:not(:first-child),
+table td:last-child button:nth-child(2),
+table td:last-child button:last-child:not(:first-child) {
+  background: #ffffff !important;
+  color: #dc2626 !important;
+  border: 1px solid #fecaca !important;
+  box-shadow: none !important;
+}
+
+.expenses-table td:last-child button:nth-child(2):hover,
+table td:last-child button:nth-child(2):hover {
+  background: #dc2626 !important;
+  color: #ffffff !important;
+  border-color: #dc2626 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 10px rgba(220, 38, 38, 0.25) !important;
+}
+
+.expenses-table td:last-child button:nth-child(2):active,
+table td:last-child button:nth-child(2):active {
+  transform: translateY(0) !important;
+  box-shadow: none !important;
+}
+
+/* Disabled state for either action button */
+.expenses-table td:last-child button:disabled,
+table td:last-child button:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Responsive Rules */
+@media (max-width: 768px) {
+  .receipt-scanner-page { padding: 16px !important; }
+  .scanner-card { padding: 24px 18px !important; }
+  .receipt-grid { grid-template-columns: 1fr !important; }
+}

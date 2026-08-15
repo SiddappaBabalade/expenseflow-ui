@@ -1,72 +1,89 @@
-.sidebar {
+/* .sidebar {
   min-height: 100vh;
-  background: #1B3A6B;
+  background: #2E5FA3;
   transition: width 0.2s ease;
   overflow: hidden;
   flex-shrink: 0;
   position: relative;
   display: flex;
   flex-direction: column;
+  box-shadow: 2px 0 12px rgba(79, 197, 16, 0.816);
 }
 
 .sidebar-nav-label {
-  padding: 24px 20px 16px;
-  border-bottom: 1px solid #2E5FA3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 22px 20px 18px;
+  margin: 0 10px;
+  border-bottom: 1px solid rgba(99, 102, 241, 0.25);
+}
+
+.sidebar-nav-label::before {
+  content: "";
+  width: 4px;
+  height: 16px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #6366F1, #818cf8);
 }
 
 .sidebar-nav-label p {
-  color: #93c5fd;
-  font-size: 11px;
-  font-weight: 600;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 700;
   margin: 0;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 1.6px;
 }
 
 .sidebar-nav {
-  padding: 12px 0;
+  padding: 14px 10px;
   flex: 1;
 }
 
 .sidebar-link {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 12px 20px;
+  gap: 14px;
+  padding: 13px 16px;
+  margin-bottom: 4px;
   text-decoration: none;
-  color: #93c5fd;
+  color: #94a3b8;
   border-left: 3px solid transparent;
-  font-size: 14px;
+  border-radius: 8px;
+  font-size: 17px;
   font-weight: 400;
+  letter-spacing: 0.2px;
   transition: all 0.15s ease;
   white-space: nowrap;
 }
 
 .sidebar-link:hover {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(99, 102, 241, 0.1);
   color: white;
 }
 
 .sidebar-link.active {
   color: #ffffff;
-  background: #2E5FA3;
-  border-left: 3px solid #0E9CDB;
+  background: #1E293B;
+  border-left: 3px solid #6366F1;
   font-weight: 600;
+  box-shadow: 0 0 16px rgba(99, 102, 241, 0.35);
 }
 
 .sidebar-link-icon {
-  font-size: 18px;
+  font-size: 19px;
   flex-shrink: 0;
 }
 
 .sidebar-footer {
   padding: 16px 20px;
-  border-top: 1px solid #2E5FA3;
-  background: #1B3A6B;
+  border-top: 1px solid rgba(99, 102, 241, 0.25);
+  background: #1E293B;
 }
 
 .sidebar-footer-label {
-  color: #93c5fd;
+  color: #94a3b8;
   font-size: 11px;
   margin: 0 0 4px;
   font-weight: 600;
@@ -77,4 +94,127 @@
   color: #ffffff;
   font-size: 13px;
   margin: 0;
+} */
+/* =========================================================
+   ROYAL BLUE SIDEBAR (MATCHING YOUR COLOR SWATCH)
+/* =========================================================
+   SIDEBAR COMPONENT
+   ========================================================= */
+
+.sidebar {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background: linear-gradient(180deg, #1d4ed8 0%, #2563eb 100%) !important; /* Updated Royal Blue Gradient */
+  transition: width 0.25s ease;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 28px 20px;
+  box-shadow: 6px 0 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ── "MENU" Section Header ── */
+.sidebar-title {
+  margin: 0 0 24px 8px;
+  padding: 0;
+  border-bottom: none !important;
+  color: rgba(255, 255, 255, 0.7); /* Soft white header */
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ── Navigation Container (Increased Vertical Gap) ── */
+.sidebar-nav {
+  padding: 0;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px; /* Increased gap between items */
+}
+
+/* ── Inactive Links (Modern Larger Font & Touch Target) ── */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 16px; 
+  padding: 14px 18px;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.95); /* Crisp white text */
+  font-size: 20px !important; /* Increased font size */
+  font-weight: 700 !important;
+  border-radius: 12px;
+  border-left: none !important;
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Hover State */
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Active Link (Dark Navy Pill Card with White Text) ── */
+.sidebar-link.active {
+  background: #0f172a !important; /* Deep contrast dark navy active pill */
+  color: #ffffff !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.35);
+  transform: scale(1.02);
+}
+
+.sidebar-link.active .sidebar-link-icon {
+  color: #ffffff !important;
+}
+
+/* ── Icons (Scaled up) ── */
+.sidebar-link-icon {
+  font-size: 26px !important; /* Scaled up icon size */
+  flex-shrink: 0;
+  width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.9);
+  transition: color 0.2s ease;
+}
+
+/* ── Footer Box ── */
+.sidebar-footer {
+  margin-top: auto;
+  padding: 16px 18px;
+  border-radius: 14px;
+  border-top: none;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+}
+
+.sidebar-footer-label {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+  margin: 0 0 4px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+.sidebar-footer-value {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }

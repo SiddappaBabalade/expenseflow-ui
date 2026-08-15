@@ -1,4 +1,4 @@
-/* ── Wrapper ── */
+/* 
 .dashboard-wrapper {
   font-family: 'Segoe UI', sans-serif;
   width: 100%;
@@ -6,7 +6,7 @@
 }
 
 /* ── Welcome banner ── */
-.dashboard-banner {
+/*.dashboard-banner {
   background: linear-gradient(135deg, #1B3A6B, #2E5FA3);
   border-radius: 16px;
   padding: 28px 40px;
@@ -30,7 +30,7 @@
 }
 
 /* ── Error ── */
-.dashboard-error {
+/*.dashboard-error {
   background: #fef2f2;
   border: 1px solid #fecaca;
   border-radius: 10px;
@@ -42,7 +42,7 @@
 }
 
 /* ── Stats grid — top row 3 columns ── */
-.stats-grid-top {
+/*.stats-grid-top {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
@@ -51,7 +51,7 @@
 }
 
 /* ── Stats grid — bottom row 3 columns ── */
-.stats-grid-bottom {
+/*.stats-grid-bottom {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
@@ -60,7 +60,7 @@
 }
 
 /* ── Single stat card ── */
-.stat-card {
+/*.stat-card {
   border-radius: 14px;
   padding: 24px 20px;
   border: 1px solid transparent;
@@ -70,7 +70,7 @@
 
 .stat-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(237, 241, 241, 0.08);
+  box-shadow: 0 6px 20px rgba(237, 240, 241, 0.08);
 }
 
 .stat-card .stat-icon {
@@ -94,7 +94,7 @@
 }
 
 /* ── Recent expenses table card ── */
-.expenses-table-card {
+/*.expenses-table-card {
   background: white;
   border-radius: 16px;
   border: 1px solid #e2e8f0;
@@ -135,7 +135,7 @@
 }
 
 /* ── Empty state ── */
-.expenses-empty {
+/*.expenses-empty {
   padding: 56px;
   text-align: center;
   color: #64748b;
@@ -160,7 +160,7 @@
 }
 
 /* ── Table ── */
-.expenses-table-wrapper {
+/*.expenses-table-wrapper {
   overflow-x: auto;
   width: 100%;
 }
@@ -242,7 +242,7 @@
 }
 
 /* ── Loader ── */
-.dashboard-loader {
+/*.dashboard-loader {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -271,7 +271,7 @@
 }
 
 /* ── Responsive ── */
-@media (max-width: 1024px) {
+/*@media (max-width: 1024px) {
   .stats-grid-top,
   .stats-grid-bottom {
     grid-template-columns: repeat(3, 1fr);
@@ -306,4 +306,343 @@
     grid-template-columns: 1fr 1fr;
     gap: 10px;
   }
+} 
+
+ */
+ /* ── Banner Container Layout ── */
+.dashboard-banner {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  text-align: left !important;
+  padding: 24px 36px !important;
+  margin-bottom: 24px !important;
+  border-radius: 20px !important;
+  background: #2563eb !important; /* Solid vibrant blue matching admin view */
+  color: #ffffff !important;
+}
+
+/* ── Banner Left Content Alignment ── */
+.banner-left {
+  flex: 1;
+  text-align: left !important;
+  padding-left: 0 !important; /* Fixed: Removed 60px offset that was un-centering layout */
+}
+
+/* Heading: Title text first, emoji at the end */
+.banner-left h1,
+.dashboard-banner h1 {
+  text-align: left !important;
+  font-size: 28px !important;
+  font-weight: 800 !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  justify-content: flex-start !important;
+  color: #ffffff !important;
+}
+
+/* Subtitle text formatting */
+.banner-left p,
+.dashboard-banner p,
+.banner-subtitle {
+  text-align: left !important;
+  margin-top: 6px !important;
+  font-size: 15px !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+  max-width: 600px !important; /* Fixed: Changed from 100px to allow text expansion */
+  width: auto !important;
+  line-height: 1.4 !important;
+  font-weight: 400 !important;
+}
+
+/* ── Banner Right Side (Date Card) ── */
+.banner-right {
+  display: flex;
+  align-items: center;
+}
+
+.banner-card {
+  min-width: 210px;
+  padding: 14px 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  text-align: center !important;
+  box-shadow: none !important;
+}
+
+.banner-card span {
+  font-size: 13px;
+  opacity: 0.9;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.banner-card h3 {
+  margin: 0 !important;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ── Banner Responsive Layout ── */
+@media (max-width: 900px) {
+  .dashboard-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px !important;
+  }
+
+  .banner-left h1,
+  .banner-left p,
+  .dashboard-banner p,
+  .banner-subtitle {
+    text-align: center !important;
+    justify-content: center !important;
+  }
+
+  .banner-right {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 16px;
+  }
+
+  .banner-card {
+    flex: 1;
+    min-width: 180px;
+  }
+}
+
+/* ── Error Notification ── */
+.dashboard-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  color: #dc2626;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* ── Recent Expenses Table Card ── */
+.expenses-table-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  width: 100%;
+  margin-top: 36px !important;
+}
+
+.expenses-table-header {
+  padding: 20px 28px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.expenses-table-header h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.btn-new-expense {
+  background: #1B3A6B;
+  color: white;
+  padding: 9px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.btn-new-expense:hover {
+  background: #2E5FA3;
+}
+
+/* ── Empty State ── */
+.expenses-empty {
+  padding: 56px;
+  text-align: center;
+  color: #64748b;
+  width: 100%;
+}
+
+.expenses-empty .empty-icon {
+  font-size: 52px;
+  margin-bottom: 14px;
+}
+
+.expenses-empty p:first-of-type {
+  margin: 0 0 8px;
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 16px;
+}
+
+.expenses-empty p:last-of-type {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* ── Expenses Table ── */
+.expenses-table-wrapper {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.expenses-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.expenses-table thead tr {
+  background: #f8fafc;
+}
+
+.expenses-table th {
+  padding: 13px 20px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.expenses-table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.expenses-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.expenses-table tbody tr:hover {
+  background: #f0f9ff;
+}
+
+.claim-number {
+  color: #2E5FA3;
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.expense-title {
+  color: #1e293b;
+}
+
+.category-badge {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.amount-cell {
+  font-weight: 700;
+  color: #1e293b;
+  white-space: nowrap;
+}
+
+.date-cell {
+  color: #64748b;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.status-badge {
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ── Dashboard Loader ── */
+.dashboard-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e2e8f0;
+  border-top: 4px solid #2E5FA3;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.dashboard-loader p {
+  color: #64748b;
+  margin: 0;
+  font-size: 15px;
+}
+
+/* ── Mobile Table Adjustments ── */
+@media (max-width: 768px) {
+  .expenses-table-header {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}
+
+/* ── Grid & Card Spacing ── */
+.dashboard-grid, 
+.stats-grid,
+.metrics-grid,
+.secondary-stats,
+.summary-cards,
+.stats-row-2,
+.dashboard-cards-secondary {
+  margin-top: 32px !important;
+  margin-bottom: 32px !important;
+}
+
+/* Chart Container Bottom Spacing */
+.chart-card,
+.chart-container,
+.expense-chart-card,
+canvas,
+svg.recharts-surface {
+  margin-bottom: 48px !important;
+}
+.dashboard-card{
+  background: var(--card);
+  color: var(--text);
+  border:1px solid var(--border);
+}
+[data-theme="dark"]{
+  --bg:#0f172a;
+  --card:#1e293b;
+  --text:#f8fafc;
+  --border:#334155;
 }

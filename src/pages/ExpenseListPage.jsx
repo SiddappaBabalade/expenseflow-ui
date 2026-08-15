@@ -100,12 +100,12 @@ export default function ExpenseListPage() {
       {/* Header */}
       <div className="expense-list-header">
         <h1>💰 My Expenses</h1>
-        <button
+        {/* <button
           className="btn-new"
           onClick={() => navigate("/expenses/new")}
         >
           + New Expense
-        </button>
+        </button> */}
       </div>
 
       {error && <div className="page-error">⚠️ {error}</div>}
@@ -218,19 +218,22 @@ export default function ExpenseListPage() {
                         </span>
                       </td>
                       <td>
-                        <div className="action-btns">
+                        
+                        <div className="action-buttons">
                           {exp.status === "DRAFT" && (
                             <>
                               <button
-                                className="btn-submit"
+                                className="action-btn submit-btn"
                                 onClick={(e) => handleSubmit(exp.id, e)}
                               >
+                                <span>📤</span>
                                 Submit
                               </button>
                               <button
-                                className="btn-delete"
+                                className="action-btn delete-btn"
                                 onClick={(e) => handleDelete(exp.id, e)}
                               >
+                                 <span>🗑️</span>
                                 Delete
                               </button>
                             </>

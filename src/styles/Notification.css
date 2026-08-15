@@ -1,0 +1,392 @@
+.notification-container{
+    position: relative;
+}
+
+/* ==========================
+   Notification Bell
+========================== */
+
+.notification-bell{
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    transition: .3s ease;
+}
+
+.notification-bell:hover{
+    background:#f3f4f6;
+}
+
+.notification-count{
+    position:absolute;
+    top:-5px;
+    right:-3px;
+    min-width:20px;
+    height:20px;
+    background:#ef4444;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:11px;
+    font-weight:700;
+}
+
+/* ==========================
+   Dropdown
+========================== */
+
+.notification-dropdown{
+
+    position:absolute;
+    top:55px;
+    right:0;
+
+    width:380px;
+    max-height:500px;
+    overflow-y:auto;
+
+    background:#fff;
+
+    border-radius:14px;
+
+    box-shadow:
+        0 15px 45px rgba(0,0,0,.18);
+
+    z-index:1000;
+
+    animation:fade .25s ease;
+
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(-10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ==========================
+   Header
+========================== */
+
+.notification-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 18px;
+
+    border-bottom:1px solid #ececec;
+
+    background:#fafafa;
+
+}
+
+.notification-header h3{
+
+    margin:0;
+    font-size:18px;
+    color:#111827;
+
+}
+
+.notification-header-buttons{
+
+    display:flex;
+    gap:8px;
+
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.mark-all-btn,
+.delete-all-btn{
+
+    border:none;
+    outline:none;
+    cursor:pointer;
+
+    padding:6px 12px;
+
+    border-radius:7px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.mark-all-btn{
+
+    background:#2563eb;
+    color:white;
+
+}
+
+.mark-all-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+.delete-all-btn{
+
+    background:#ef4444;
+    color:white;
+
+}
+
+.delete-all-btn:hover{
+
+    background:#dc2626;
+
+}
+
+/* ==========================
+   Notification Item
+========================== */
+
+.notification-item{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+
+    padding:16px;
+
+    border-bottom:1px solid #f1f1f1;
+
+    transition:.25s;
+
+}
+
+.notification-item:hover{
+
+    background:#f8fafc;
+
+}
+
+.notification-item.unread{
+
+    background:#eef6ff;
+
+}
+
+.notification-item.read{
+
+    opacity:.75;
+
+}
+
+/* ==========================
+   Left Side
+========================== */
+
+.notification-left{
+
+    display:flex;
+    gap:14px;
+
+    cursor:pointer;
+
+    flex:1;
+
+}
+
+.notification-icon{
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    background:#eef4ff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:20px;
+
+    flex-shrink:0;
+
+}
+
+.notification-content{
+
+    flex:1;
+
+}
+
+.notification-content h4{
+
+    margin:0;
+
+    font-size:15px;
+
+    color:#111827;
+
+}
+
+.notification-content p{
+
+    margin:6px 0;
+
+    font-size:13px;
+
+    line-height:1.45;
+
+    color:#6b7280;
+
+}
+
+.notification-content small{
+
+    color:#9ca3af;
+
+    font-size:11px;
+
+}
+
+/* ==========================
+   Right Side
+========================== */
+
+.notification-actions{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+}
+
+.notification-dot{
+
+    width:10px;
+    height:10px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+}
+
+.delete-icon{
+
+    color:#ef4444;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.delete-icon:hover{
+
+    color:#dc2626;
+
+    transform:scale(1.15);
+
+}
+
+/* ==========================
+   Empty State
+========================== */
+
+.empty-notification{
+
+    padding:45px 20px;
+
+    text-align:center;
+
+    color:#9ca3af;
+
+    font-size:14px;
+
+}
+
+/* ==========================
+   Footer
+========================== */
+
+.notification-footer{
+
+    padding:15px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    color:#2563eb;
+
+    cursor:pointer;
+
+    background:#fafafa;
+
+    border-top:1px solid #ececec;
+
+    transition:.25s;
+
+}
+
+.notification-footer:hover{
+
+    background:#eff6ff;
+
+    color:#1d4ed8;
+
+}
+
+/* ==========================
+   Scrollbar
+========================== */
+
+.notification-dropdown::-webkit-scrollbar{
+
+    width:7px;
+
+}
+
+.notification-dropdown::-webkit-scrollbar-thumb{
+
+    background:#d1d5db;
+
+    border-radius:10px;
+
+}
+
+.notification-dropdown::-webkit-scrollbar-thumb:hover{
+
+    background:#9ca3af;
+
+}
+
+.notification-new-badge {
+  background: #2563eb;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}

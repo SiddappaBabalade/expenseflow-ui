@@ -9,12 +9,13 @@
 html, body, #root {
   width: 100%;
   height: 100%;
-  overflow-x: hidden;
+  overflow: hidden;
 }
 
 body {
   font-family: 'Segoe UI', sans-serif;
   background: #f8fafc;
+  /* overflow-x: hidden; */
 }
 
   --text: #6b6375;
@@ -73,9 +74,9 @@ body {
 }
 
 #root {
-  width: 1126px;
+  
   max-width: 100%;
-  margin: 0 auto;
+  
   text-align: center;
   border-inline: 1px solid var(--border);
   min-height: 100svh;
@@ -126,4 +127,31 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+}
+
+:root{
+  --bg:#f8fafc;
+  --card:#ffffff;
+  --text:#1e293b;
+  --border:#dbeafe;
+}
+
+[data-theme="dark"]{
+  --bg:#0f172a;
+  --card:#1e293b;
+  --text:#f8fafc;
+  --border:#334155;
+}
+.theme-toggle{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  background:var(--card);
+  border:1px solid var(--border);
 }
